@@ -1,0 +1,4 @@
+{
+  "_ajuda": "Acoes opcionais do Game Mode. Cada acao tem: name, path (programa), args (lista de textos) e when (enter ou exit). Sem shell; so .exe, .bat, .cmd ou .lnk existentes.",
+  "actions": []
+}

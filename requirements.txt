@@ -1,0 +1,6 @@
+PySide6
+requests
+pygame
+psutil
+pyinstaller
+yt-dlp[default]

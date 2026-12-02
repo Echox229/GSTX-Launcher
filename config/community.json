@@ -1,0 +1,9 @@
+{
+  "discord": {
+    "enabled": true,
+    "label": "Discord",
+    "url": "https://discord.gg/SEU_CONVITE_AQUI",
+    "openExternal": true,
+    "allowAnyHost": false
+  }
+}
